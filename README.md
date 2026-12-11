@@ -114,7 +114,7 @@ The mark, inflated into a puffy vinyl balloon: comfy, not childish. Every expres
 | sleepy | `sapa-face-sleepy.png` | Off hours, "runs while you sleep" |
 | dizzy | `sapa-face-dizzy.png` | The before: messy inbox, too many DMs |
 
-Faceless poses for big hero objects: `sapa-hello-front`, `sapa-hello-float`, `sapa-hello-tilt` (same 3D model), and `sapa-hello-squish` (still the older render; to be redone).
+Faceless poses for big hero objects: `sapa-hello-front`, `sapa-hello-float`, `sapa-hello-tilt` and `sapa-hello-squish` (all from the same 3D model).
 
 Character rules:
 - **Never** hands, arms, brows, nose or blush, and **never a face on the yellow bubble**.
@@ -132,7 +132,7 @@ Character rules:
 | `02-on-color/` | Lockup and mark for ink and yellow grounds |
 | `03-mono/` | One-colour versions (ink, paper) |
 | `04-icon/` | Flat favicon (SVG, 32 px), Apple touch icon, 512 px icon, 1024 px avatars (paper, ink); 3D balloon site icons (`*-3d*`, as on sapa.agency) |
-| `05-character/` | Balloon character from one 3D model: 8 expressions + 4 faceless poses (transparent PNG; `sapa-hello-squish` is the older render) |
+| `05-character/` | Balloon character from one 3D model: 8 expressions + 4 faceless poses (transparent PNG) |
 | `guidelines/` | The images on this page |
 
 **SVG** for web and print (scales without loss). **PNG** for slides, docs and anywhere SVG isn't accepted.
