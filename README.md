@@ -99,9 +99,9 @@ Below these sizes the gap between the two bubbles closes up. Use the mark instea
 
 ## 7. The character
 
-<img src="guidelines/characters.png" width="100%" alt="The Sapa balloon character: eight expressions">
+<img src="guidelines/characters.png" width="100%" alt="The Sapa balloon character: eight expressions with debossed faces">
 
-The mark, inflated into a puffy vinyl balloon: comfy, not childish. Every expression is rendered from **one 3D model** (Blender) with the same "excited" vinyl skin, so the set always matches. **The face lives on the ink (agent) bubble only.**
+The mark, inflated into a puffy vinyl balloon: comfy, not childish. Every expression is rendered from **one 3D model** (Blender) with the same "excited" vinyl skin, so the set always matches. The faces are **debossed**: pressed into the black vinyl, never printed or glowing on top. **The face lives on the ink (agent) bubble only.**
 
 | Expression | File | Use it for |
 |---|---|---|
@@ -132,7 +132,7 @@ Character rules:
 | `02-on-color/` | Lockup and mark for ink and yellow grounds |
 | `03-mono/` | One-colour versions (ink, paper) |
 | `04-icon/` | Flat favicon (SVG, 32 px), Apple touch icon, 512 px icon, 1024 px avatars (paper, ink); 3D balloon site icons (`*-3d*`, as on sapa.agency) |
-| `05-character/` | Balloon character from one 3D model: 8 expressions + 4 faceless poses (transparent PNG) |
+| `05-character/` | Balloon character from one 3D model: 8 expressions with debossed faces + 4 faceless poses (transparent PNG) |
 | `guidelines/` | The images on this page |
 
 **SVG** for web and print (scales without loss). **PNG** for slides, docs and anywhere SVG isn't accepted.
